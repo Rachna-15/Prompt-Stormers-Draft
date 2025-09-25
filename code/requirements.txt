@@ -1,0 +1,47 @@
+# Core RAG and LangChain
+langchain==0.2.12
+langchain-community==0.2.11
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# Vector stores
+# faiss wheels may not exist for Python 3.13 on Windows; install only where supported
+faiss-cpu==1.11.0; python_version < "3.13"
+weaviate-client==4.7.1
+
+# Document ingestion
+pdfplumber==0.11.4
+python-docx==1.1.2
+
+# Language detection
+langdetect==1.0.9
+# Optional, may lack wheels on Python 3.13; code works without it
+fasttext-wheel==0.9.2; python_version < "3.12"
+
+# Transformers and inference
+transformers==4.44.2
+accelerate==0.34.2
+sentencepiece>=0.1.99
+
+# ASR (pick one via config)
+# Install PyTorch per platform/CUDA from https://pytorch.org if using whisper
+faster-whisper==1.0.3
+vosk==0.3.45
+
+# TTS backends
+gTTS==2.5.3
+
+# Audio utils
+soundfile==0.12.1
+pydub==0.25.1
+
+# Config and utilities
+pydantic==2.9.2
+python-dotenv==1.0.1
+rich==13.8.1
+click==8.1.7
+# Use NumPy compatible with each Python version
+numpy<2; python_version < "3.12"
+numpy>=2.1.1; python_version >= "3.12"
+# scikit-learn not required; remove to avoid Py3.13 build issues
