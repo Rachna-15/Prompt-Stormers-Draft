@@ -7,7 +7,7 @@ import os
 from openai import OpenAI
 
 # Set up OpenRouter configuration
-api_key = os.getenv("OPENAI_API_KEY", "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")  # Replace with your actual OpenRouter API key
+api_key = os.getenv("OPENAI_API_KEY", "")  # Replace with your actual OpenRouter API key
 base_url = "https://openrouter.ai/api/v1"
 model_id = "z-ai/glm-4.5-air:free"
 
