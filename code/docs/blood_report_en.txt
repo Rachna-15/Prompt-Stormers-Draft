@@ -1,0 +1,29 @@
+
+Blood Test Report
+
+1. Hemoglobin Level:
+The hemoglobin level measures the amount of hemoglobin in your blood, which is responsible for carrying oxygen. Normal range: 12–16 g/dL for females and 13–17 g/dL for males.
+
+2. White Blood Cell Count (WBC):
+WBC count helps detect infections or inflammation. A normal WBC count is between 4,000 and 11,000 per microliter of blood.
+
+3. Platelet Count:
+Platelets help with blood clotting. The normal range is 150,000–450,000 platelets per microliter.
+
+4. Blood Glucose Level:
+This test measures the sugar level in your blood. Normal fasting glucose range: 70–100 mg/dL. High levels may indicate diabetes.
+
+5. Cholesterol Profile:
+This includes total cholesterol, HDL (good cholesterol), LDL (bad cholesterol), and triglycerides. High LDL or triglycerides can increase the risk of heart disease.
+
+6. Liver Function Tests (LFT):
+These measure enzymes like ALT, AST, and bilirubin to assess liver health. Abnormal values can indicate liver damage or infection.
+
+7. Kidney Function Tests (KFT):
+Includes serum creatinine and urea levels. High values may suggest impaired kidney function.
+
+8. Vitamin D and B12 Levels:
+These tests determine nutritional deficiencies that may cause fatigue, weakness, or other symptoms.
+
+Conclusion:
+Your doctor will review these results in context with your symptoms and medical history to provide recommendations.

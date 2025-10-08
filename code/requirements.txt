@@ -8,6 +8,7 @@ sentence-transformers==3.0.1
 # Vector stores
 # faiss wheels may not exist for Python 3.13 on Windows; install only where supported
 faiss-cpu==1.11.0; python_version < "3.13"
+qdrant-client==1.9.0
 weaviate-client==4.7.1
 
 # Document ingestion
@@ -23,6 +24,9 @@ fasttext-wheel==0.9.2; python_version < "3.12"
 transformers==4.44.2
 accelerate==0.34.2
 sentencepiece>=0.1.99
+
+# OpenAI (for GPT-4 family models)
+openai>=1.51.0
 
 # ASR (pick one via config)
 # Install PyTorch per platform/CUDA from https://pytorch.org if using whisper

@@ -7,11 +7,10 @@ from typing import Iterable, List, Optional
 import pdfplumber  # type: ignore
 from docx import Document  # type: ignore
 from sentence_transformers import SentenceTransformer
-import faiss
 import pickle
 from typing import Tuple
 import hashlib
-from .vectorstores import FaissStore
+from .vectorstores import QdrantStore
 
 
 @dataclass
@@ -79,7 +78,7 @@ def ingest_paths(paths: Iterable[str]) -> List[IngestedDocument]:
 
 
 # --------------------------
-# Save embeddings to FAISS
+# Save embeddings to Qdrant
 # --------------------------
 def _hash_text(text: str) -> str:
     h = hashlib.sha256()
@@ -99,10 +98,10 @@ def save_embeddings(documents: List[IngestedDocument], index_dir="./data/index")
         print("No texts to embed")
         return
 
-    embeddings = model.encode(texts, convert_to_numpy=False, normalize_embeddings=True).tolist()
+    embeddings = model.encode(texts, convert_to_numpy=True, normalize_embeddings=True).tolist()
     dim = len(embeddings[0])
 
-    store = FaissStore(dim=dim, index_dir=index_dir)
+    store = QdrantStore(dim=dim, index_dir=index_dir)
     metas = []
     for d in documents:
         meta = d.metadata or {"source": os.path.basename(d.source_path)}

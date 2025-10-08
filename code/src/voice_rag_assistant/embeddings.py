@@ -9,7 +9,7 @@ class EmbeddingsModel:
 		self.model = SentenceTransformer(model_name)
 
 	def embed_documents(self, texts: List[str]) -> List[List[float]]:
-		# Use numpy output then convert to lists for downstream FAISS add
+        # Use numpy output then convert to lists for downstream vector store add
 		return self.model.encode(texts, convert_to_numpy=True, normalize_embeddings=True).tolist()
 
 	def embed_query(self, text: str) -> List[float]:

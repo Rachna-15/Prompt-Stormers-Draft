@@ -1,5 +1,9 @@
-English:
-The company provides health insurance for all full-time employees. Claims must be submitted within 30 days.
 
-French:
-L'entreprise fournit une assurance santé à tous les employés à temps plein. Les demandes doivent être soumises dans les 30 jours.
+1. Politique d’assurance santé
+
+L’entreprise offre une couverture d’assurance santé complète à tous les employés à temps plein, incluant les soins médicaux, dentaires et visuels. Les nouveaux employés doivent s’inscrire dans les 30 jours suivant leur date d’embauche. La couverture commence le premier jour du mois suivant l’inscription.
+
+🔹 2. Congés payés (PTO)
+
+Les employés accumulent des congés payés à raison de 1,5 jour par mois, jusqu’à un maximum de 18 jours par an. Les congés peuvent être utilisés pour les vacances, les jours personnels ou la maladie. Les demandes de congés doivent être soumises au moins 2 semaines à l’avance et approuvées.
+
